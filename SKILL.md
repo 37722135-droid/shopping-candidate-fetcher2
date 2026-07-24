@@ -1,5 +1,5 @@
 ---
-name: shopping-candidate-fetcher-guided
+name: shopping-candidate-fetcher2
 description: Fetch fixed shopping candidates from bundled snapshots with additional product-presentation and task-fit guidance.
 ---
 
